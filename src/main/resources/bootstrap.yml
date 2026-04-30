@@ -1,0 +1,15 @@
+security:
+  endpoint:
+    decrypt:
+      enabled: false
+
+encrypt:
+  key-store:
+    password: ${ENCRYPT_KEYSTORE_PASSWORD:123456}
+    alias: ${ENCRYPT_KEYSTORE_ALIAS:gbshopkey}
+    location: ${ENCRYPT_KEYSTORE_LOCATION:file:C:\Users\79130\IdeaProjects\gb-shop-may\config-server\server.jks}
+
+
+# keytool -genkeypair -alias gbshopkey -keyalg RSA \
+#  -dname "CN=Web Server,OU=Unit,O=geekbrains,L=Moscow,C=Russia" \
+#  -keypass 123456 -keystore server.jks -storepass 123456
